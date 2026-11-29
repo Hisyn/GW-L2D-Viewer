@@ -1,0 +1,590 @@
+{
+  "Version": 3,
+  "Name": "31116",
+  "FileReferences": {
+    "Moc": "31116.moc3",
+    "Textures": [
+      "textures/texture_00.png",
+      "textures/texture_01.png"
+    ],
+    "Physics": null,
+    "Motions": {
+      "bg1": [
+        {
+          "File": "motions/bg1.motion3.json"
+        }
+      ],
+      "change_Black_idle4": [
+        {
+          "File": "motions/change_Black_idle4.motion3.json"
+        }
+      ],
+      "change_Black_idle4_sp2": [
+        {
+          "File": "motions/change_Black_idle4_sp2.motion3.json"
+        }
+      ],
+      "change_White_idle": [
+        {
+          "File": "motions/change_White_idle.motion3.json"
+        }
+      ],
+      "change_White_idle1": [
+        {
+          "File": "motions/change_White_idle1.motion3.json"
+        }
+      ],
+      "changeIdle": [
+        {
+          "File": "motions/changeIdle.motion3.json"
+        }
+      ],
+      "changeIdle_kr": [
+        {
+          "File": "motions/changeIdle_kr.motion3.json"
+        }
+      ],
+      "idle": [
+        {
+          "File": "motions/idle.motion3.json"
+        }
+      ],
+      "idle_01": [
+        {
+          "File": "motions/idle_01.motion3.json"
+        }
+      ],
+      "idle_01_kr": [
+        {
+          "File": "motions/idle_01_kr.motion3.json"
+        }
+      ],
+      "idle_02": [
+        {
+          "File": "motions/idle_02.motion3.json"
+        }
+      ],
+      "idle_02_kr": [
+        {
+          "File": "motions/idle_02_kr.motion3.json"
+        }
+      ],
+      "idle_03": [
+        {
+          "File": "motions/idle_03.motion3.json"
+        }
+      ],
+      "idle_03_kr": [
+        {
+          "File": "motions/idle_03_kr.motion3.json"
+        }
+      ],
+      "idle1": [
+        {
+          "File": "motions/idle1.motion3.json"
+        }
+      ],
+      "idle1_sp": [
+        {
+          "File": "motions/idle1_sp.motion3.json"
+        }
+      ],
+      "idle2": [
+        {
+          "File": "motions/idle2.motion3.json"
+        }
+      ],
+      "idle2_kr": [
+        {
+          "File": "motions/idle2_kr.motion3.json"
+        }
+      ],
+      "idle4": [
+        {
+          "File": "motions/idle4.motion3.json"
+        }
+      ],
+      "idle4_sp1": [
+        {
+          "File": "motions/idle4_sp1.motion3.json"
+        }
+      ],
+      "idle4_sp2": [
+        {
+          "File": "motions/idle4_sp2.motion3.json"
+        }
+      ],
+      "in": [
+        {
+          "File": "motions/in.motion3.json"
+        }
+      ],
+      "in_kr": [
+        {
+          "File": "motions/in_kr.motion3.json"
+        }
+      ],
+      "rodBreast2": [
+        {
+          "File": "motions/rodBreast2.motion3.json"
+        }
+      ],
+      "rodBreast2_kr": [
+        {
+          "File": "motions/rodBreast2_kr.motion3.json"
+        }
+      ],
+      "rodBreastL1": [
+        {
+          "File": "motions/rodBreastL1.motion3.json"
+        }
+      ],
+      "rodBreastL1_kr": [
+        {
+          "File": "motions/rodBreastL1_kr.motion3.json"
+        }
+      ],
+      "rodBreastR1": [
+        {
+          "File": "motions/rodBreastR1.motion3.json"
+        }
+      ],
+      "rodBreastR1_kr": [
+        {
+          "File": "motions/rodBreastR1_kr.motion3.json"
+        }
+      ],
+      "rodKey1": [
+        {
+          "File": "motions/rodKey1.motion3.json"
+        }
+      ],
+      "rodKey1_kr": [
+        {
+          "File": "motions/rodKey1_kr.motion3.json"
+        }
+      ],
+      "rodLeg1": [
+        {
+          "File": "motions/rodLeg1.motion3.json"
+        }
+      ],
+      "rodLeg1_kr": [
+        {
+          "File": "motions/rodLeg1_kr.motion3.json"
+        }
+      ],
+      "rodLeg2": [
+        {
+          "File": "motions/rodLeg2.motion3.json"
+        }
+      ],
+      "rodLeg2_kr": [
+        {
+          "File": "motions/rodLeg2_kr.motion3.json"
+        }
+      ],
+      "rodLeg3": [
+        {
+          "File": "motions/rodLeg3.motion3.json"
+        }
+      ],
+      "rodLeg3_kr": [
+        {
+          "File": "motions/rodLeg3_kr.motion3.json"
+        }
+      ],
+      "rodPillow3": [
+        {
+          "File": "motions/rodPillow3.motion3.json"
+        }
+      ],
+      "rodPillow3_kr": [
+        {
+          "File": "motions/rodPillow3_kr.motion3.json"
+        }
+      ],
+      "tapBreast1": [
+        {
+          "File": "motions/tapBreast1.motion3.json"
+        }
+      ],
+      "tapBreast1_kr": [
+        {
+          "File": "motions/tapBreast1_kr.motion3.json"
+        }
+      ],
+      "tapBreast3": [
+        {
+          "File": "motions/tapBreast3.motion3.json"
+        }
+      ],
+      "tapBreast3_kr": [
+        {
+          "File": "motions/tapBreast3_kr.motion3.json"
+        }
+      ],
+      "tapButt1": [
+        {
+          "File": "motions/tapButt1.motion3.json"
+        }
+      ],
+      "tapButt1_kr": [
+        {
+          "File": "motions/tapButt1_kr.motion3.json"
+        }
+      ],
+      "tapButt2": [
+        {
+          "File": "motions/tapButt2.motion3.json"
+        }
+      ],
+      "tapButt2_kr": [
+        {
+          "File": "motions/tapButt2_kr.motion3.json"
+        }
+      ],
+      "tapButt3_1": [
+        {
+          "File": "motions/tapButt3_1.motion3.json"
+        }
+      ],
+      "tapButt3_1_kr": [
+        {
+          "File": "motions/tapButt3_1_kr.motion3.json"
+        }
+      ],
+      "tapButt3_2": [
+        {
+          "File": "motions/tapButt3_2.motion3.json"
+        }
+      ],
+      "tapButt3_2_kr": [
+        {
+          "File": "motions/tapButt3_2_kr.motion3.json"
+        }
+      ],
+      "tapClothes3": [
+        {
+          "File": "motions/tapClothes3.motion3.json"
+        }
+      ],
+      "tapClothes3_kr": [
+        {
+          "File": "motions/tapClothes3_kr.motion3.json"
+        }
+      ],
+      "tapCondom3_1": [
+        {
+          "File": "motions/tapCondom3_1.motion3.json"
+        }
+      ],
+      "tapCondom3_1_kr": [
+        {
+          "File": "motions/tapCondom3_1_kr.motion3.json"
+        }
+      ],
+      "tapCondom3_2": [
+        {
+          "File": "motions/tapCondom3_2.motion3.json"
+        }
+      ],
+      "tapCondom3_2_kr": [
+        {
+          "File": "motions/tapCondom3_2_kr.motion3.json"
+        }
+      ],
+      "tapHana1": [
+        {
+          "File": "motions/tapHana1.motion3.json"
+        }
+      ],
+      "tapHana1_kr": [
+        {
+          "File": "motions/tapHana1_kr.motion3.json"
+        }
+      ],
+      "tapHand1": [
+        {
+          "File": "motions/tapHand1.motion3.json"
+        }
+      ],
+      "tapHand1_kr": [
+        {
+          "File": "motions/tapHand1_kr.motion3.json"
+        }
+      ],
+      "tapHand2": [
+        {
+          "File": "motions/tapHand2.motion3.json"
+        }
+      ],
+      "tapHand2_kr": [
+        {
+          "File": "motions/tapHand2_kr.motion3.json"
+        }
+      ],
+      "tapHand2_sp": [
+        {
+          "File": "motions/tapHand2_sp.motion3.json"
+        }
+      ],
+      "tapHand2_sp_kr": [
+        {
+          "File": "motions/tapHand2_sp_kr.motion3.json"
+        }
+      ],
+      "tapHead1": [
+        {
+          "File": "motions/tapHead1.motion3.json"
+        }
+      ],
+      "tapHead1_kr": [
+        {
+          "File": "motions/tapHead1_kr.motion3.json"
+        }
+      ],
+      "tapHead2": [
+        {
+          "File": "motions/tapHead2.motion3.json"
+        }
+      ],
+      "tapHead2_kr": [
+        {
+          "File": "motions/tapHead2_kr.motion3.json"
+        }
+      ],
+      "tapHead3": [
+        {
+          "File": "motions/tapHead3.motion3.json"
+        }
+      ],
+      "tapHead3_kr": [
+        {
+          "File": "motions/tapHead3_kr.motion3.json"
+        }
+      ],
+      "tapKey1": [
+        {
+          "File": "motions/tapKey1.motion3.json"
+        }
+      ],
+      "tapKey1_kr": [
+        {
+          "File": "motions/tapKey1_kr.motion3.json"
+        }
+      ],
+      "tapLeg1": [
+        {
+          "File": "motions/tapLeg1.motion3.json"
+        }
+      ],
+      "tapLeg1_kr": [
+        {
+          "File": "motions/tapLeg1_kr.motion3.json"
+        }
+      ],
+      "tapLeg2": [
+        {
+          "File": "motions/tapLeg2.motion3.json"
+        }
+      ],
+      "tapLeg2_kr": [
+        {
+          "File": "motions/tapLeg2_kr.motion3.json"
+        }
+      ],
+      "tapLeg3_1": [
+        {
+          "File": "motions/tapLeg3_1.motion3.json"
+        }
+      ],
+      "tapLeg3_1_kr": [
+        {
+          "File": "motions/tapLeg3_1_kr.motion3.json"
+        }
+      ],
+      "tapLeg3_2": [
+        {
+          "File": "motions/tapLeg3_2.motion3.json"
+        }
+      ],
+      "tapLeg3_2_kr": [
+        {
+          "File": "motions/tapLeg3_2_kr.motion3.json"
+        }
+      ],
+      "tapPiano2_1": [
+        {
+          "File": "motions/tapPiano2_1.motion3.json"
+        }
+      ],
+      "tapPiano2_1_kr": [
+        {
+          "File": "motions/tapPiano2_1_kr.motion3.json"
+        }
+      ],
+      "tapPiano2_2": [
+        {
+          "File": "motions/tapPiano2_2.motion3.json"
+        }
+      ],
+      "tapPiano2_2_kr": [
+        {
+          "File": "motions/tapPiano2_2_kr.motion3.json"
+        }
+      ],
+      "tapPiano2_3": [
+        {
+          "File": "motions/tapPiano2_3.motion3.json"
+        }
+      ],
+      "tapPiano2_3_kr": [
+        {
+          "File": "motions/tapPiano2_3_kr.motion3.json"
+        }
+      ],
+      "tapPiano2_4": [
+        {
+          "File": "motions/tapPiano2_4.motion3.json"
+        }
+      ],
+      "tapPiano2_4_kr": [
+        {
+          "File": "motions/tapPiano2_4_kr.motion3.json"
+        }
+      ],
+      "tapScence2": [
+        {
+          "File": "motions/tapScence2.motion3.json"
+        }
+      ],
+      "tapTea1_1": [
+        {
+          "File": "motions/tapTea1_1.motion3.json"
+        }
+      ],
+      "tapTea1_1_kr": [
+        {
+          "File": "motions/tapTea1_1_kr.motion3.json"
+        }
+      ],
+      "tapTea1_2": [
+        {
+          "File": "motions/tapTea1_2.motion3.json"
+        }
+      ],
+      "tapTea2_1": [
+        {
+          "File": "motions/tapTea2_1.motion3.json"
+        }
+      ],
+      "tapTea2_2": [
+        {
+          "File": "motions/tapTea2_2.motion3.json"
+        }
+      ],
+      "tapTea2_2_kr": [
+        {
+          "File": "motions/tapTea2_2_kr.motion3.json"
+        }
+      ],
+      "tapTea2_3": [
+        {
+          "File": "motions/tapTea2_3.motion3.json"
+        }
+      ],
+      "tapTea2_3_kr": [
+        {
+          "File": "motions/tapTea2_3_kr.motion3.json"
+        }
+      ],
+      "tapTea2_4": [
+        {
+          "File": "motions/tapTea2_4.motion3.json"
+        }
+      ],
+      "tapTea2_4_kr": [
+        {
+          "File": "motions/tapTea2_4_kr.motion3.json"
+        }
+      ],
+      "tapTissue3_1": [
+        {
+          "File": "motions/tapTissue3_1.motion3.json"
+        }
+      ],
+      "tapTissue3_1_kr": [
+        {
+          "File": "motions/tapTissue3_1_kr.motion3.json"
+        }
+      ],
+      "tapTissue3_2": [
+        {
+          "File": "motions/tapTissue3_2.motion3.json"
+        }
+      ],
+      "tapTissue3_2_kr": [
+        {
+          "File": "motions/tapTissue3_2_kr.motion3.json"
+        }
+      ],
+      "tapWine3_1": [
+        {
+          "File": "motions/tapWine3_1.motion3.json"
+        }
+      ],
+      "tapWine3_2": [
+        {
+          "File": "motions/tapWine3_2.motion3.json"
+        }
+      ],
+      "tapWine3_2_kr": [
+        {
+          "File": "motions/tapWine3_2_kr.motion3.json"
+        }
+      ],
+      "tapWine3_3": [
+        {
+          "File": "motions/tapWine3_3.motion3.json"
+        }
+      ],
+      "tapWine3_3_kr": [
+        {
+          "File": "motions/tapWine3_3_kr.motion3.json"
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "exp2",
+        "File": "expressions/exp2.exp3.json"
+      },
+      {
+        "Name": "exp3",
+        "File": "expressions/exp3.exp3.json"
+      },
+      {
+        "Name": "exp1",
+        "File": "expressions/exp1.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeROpen",
+        "ParamEyeLOpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

@@ -407,7 +407,8 @@ export default {
     "spine": "painting_1051",
     "cutscene": "105104",
     "dating": "1051",
-    "audio": ""
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2120140203939791034"
   },
     "1052": {
     "charName": "Ghengis Khan",
@@ -711,7 +712,8 @@ export default {
     "spine": "Painting_21078",
     "cutscene": "2107804",
     "dating": "21078",
-    "audio": ""
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2117630281251483839"
   },
     "21079": {
     "charName": "Gawain",
@@ -727,7 +729,8 @@ export default {
     "spine": "Painting_21080",
     "cutscene": "2108004",
     "dating": "21080",
-    "audio": ""
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2123685896428073288"
   },
     "21081": {
     "charName": "Astolfo",
@@ -800,7 +803,8 @@ export default {
     "spine": "Painting_21089",
     "cutscene": "2108904",
     "dating": "21089",
-    "audio": ""
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2120041684457398723"
   },
     "21090": {
     "charName": "Huang Zhong",
@@ -906,7 +910,8 @@ export default {
     "spine": "Painting_31079",
     "cutscene": "3107904",
     "dating": "21079",
-    "audio": ""
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2122142675755491419"
   },
     "31103": {
     "charName": "Tamamo no Mae",
@@ -966,7 +971,8 @@ export default {
     "spine": "Painting_31110",
     "cutscene": "3111004",
     "dating": "31110",
-    "audio": ""
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2118977718209618139"
   },
     "31111": {
     "charName": "Xiang Yu",
@@ -1018,8 +1024,9 @@ export default {
     "costumeName": "UR EX",
     "spine": "Painting_31116",
     "cutscene": "3111604",
-    "dating": "",
-    "audio": ""
+    "dating": "31116",
+    "audio": "",
+    "showcase_link": "https://x.com/nolimitver/status/2125916965449662608"
   },
     "31117": {
     "charName": "Sanzang",
@@ -1130,6 +1137,14 @@ export default {
     "costumeName": "UR EX",
     "spine": "Painting_31130",
     "cutscene": "3113004",
+    "dating": "",
+    "audio": ""
+  },
+    "31131": {
+    "charName": "Isamu Kondo",
+    "costumeName": "UR EX",
+    "spine": "Painting_31131",
+    "cutscene": "3113104",
     "dating": "",
     "audio": ""
   },

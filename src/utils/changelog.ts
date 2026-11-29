@@ -1,5 +1,13 @@
 export default [
   {
+    "date": "11/28/2026",
+    "changes": [
+      "Added Bride interactions showcase links for Odysseus, Ma Chao, Gawain, Takenaka Hanbei, Sakata Kintoki, Yao Bikuni & Tomoe Gozen.",
+      "Updated Odysseus: Added Bride animations.",
+      "Added Isamu Kondo: Idle, Date and Ultimate skill animations.",
+    ]
+  },
+  {
     "date": "11/01/2026",
     "changes": [
       "Added Bride interactions showcase links for Tamamo-no-Mae, Orion, Li Bai, Perseus, Xiang Yu, Minamoto no Yorimitsu, Himiko & Huang Zhong.",
